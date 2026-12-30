@@ -1,0 +1,10 @@
+{
+  "name": "Ellion Media Player",
+  "short_name": "Ellion Player",
+  "description": "An offline-first local media player.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101116",
+  "theme_color": "#101116",
+  "icons": []
+}
